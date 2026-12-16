@@ -8,7 +8,7 @@
     "source_sha": "4c51e23f168384750a591a14038b8961268db32f",
     "changelog": "更新日志（Changelog）：\n- i18n: Translations update from Hosted Weblate (#959) (Weblate (bot))\n- fix(installer): defer dialog backgrounding until biometric authentication completes (#960) (Matt Van Horn)\n- refactor: use explicit backing fields for exposed flows (wxxsfxyzm)\n- refactor: use cheaper Compose state and layout callbacks (wxxsfxyzm)\n- fix: skip the blank first frame when collecting theme state (wxxsfxyzm)\n\n**Full Changelog:** [`26.09...26.12.4c51e23`](https://github.com/wxxsfxyzm/InstallerX-Revived/compare/26.09...26.12.4c51e23)"
   },
-  "status": "pending",
+  "status": "complete",
   "delivery": {
     "next_index": 1,
     "pending_index": null,
