@@ -10,9 +10,11 @@
   },
   "status": "pending",
   "delivery": {
-    "next_index": 0,
-    "pending_index": 0,
-    "message_ids": [],
+    "next_index": 1,
+    "pending_index": null,
+    "message_ids": [
+      110
+    ],
     "payload_sha256": "fd1a9afa900aff8daf48aa549854b0ef7ed9d12da2020fad233fad6e0c404905"
   }
 }
